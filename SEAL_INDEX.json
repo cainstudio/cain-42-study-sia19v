@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "sia19v-mutation-audit-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/sia19v-mutation-audit-2026-11-30/",
+   "decision_id": "fd_6198a722d27d4d26a5c2eb39",
+   "ip_flagged": 0,
+   "merkle_root": "8b0c6e1c95662a3be595f9dd8d8f011417a098df9471af23d06dabb258c3b1c9",
+   "seal_label": "OMEGA-000001255",
+   "seal_number": 1255,
+   "sealed_at": "2026-11-30T20:13:49Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_sia19v_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
